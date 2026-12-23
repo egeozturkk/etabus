@@ -1,0 +1,3002 @@
+[
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5001",
+  "Saat": "10:23:38",
+  "Boylam": "29.0177133379677",
+  "Enlem": "42.4999646261132",
+  "Hiz": "25",
+  "Plaka": "34 XX 0001"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-002",
+  "Saat": "10:24:15",
+  "Boylam": "29.0391133261638",
+  "Enlem": "42.4897936043621",
+  "Hiz": "0",
+  "Plaka": "34 XX 0002"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1003",
+  "Saat": "10:24:43",
+  "Boylam": "29.0298045321910",
+  "Enlem": "42.5191685805233",
+  "Hiz": "0",
+  "Plaka": "34 XX 0003"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5004",
+  "Saat": "10:24:47",
+  "Boylam": "29.0126776379544",
+  "Enlem": "42.5002458591207",
+  "Hiz": "25",
+  "Plaka": "34 XX 0004"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-005",
+  "Saat": "10:23:56",
+  "Boylam": "28.9703557136197",
+  "Enlem": "42.4808845922636",
+  "Hiz": "38",
+  "Plaka": "34 XX 0005"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1006",
+  "Saat": "10:24:37",
+  "Boylam": "28.9289926792614",
+  "Enlem": "42.4999249305310",
+  "Hiz": "25",
+  "Plaka": "34 XX 0006"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5007",
+  "Saat": "10:24:25",
+  "Boylam": "28.9700709792775",
+  "Enlem": "42.5210052337688",
+  "Hiz": "25",
+  "Plaka": "34 XX 0007"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-008",
+  "Saat": "10:23:36",
+  "Boylam": "29.0340582339887",
+  "Enlem": "42.5207164583298",
+  "Hiz": "0",
+  "Plaka": "34 XX 0008"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1009",
+  "Saat": "10:24:30",
+  "Boylam": "29.0501183313212",
+  "Enlem": "42.4971879493331",
+  "Hiz": "0",
+  "Plaka": "34 XX 0009"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5010",
+  "Saat": "10:24:45",
+  "Boylam": "28.9702751692319",
+  "Enlem": "42.5230995711564",
+  "Hiz": "25",
+  "Plaka": "34 XX 0010"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-011",
+  "Saat": "10:24:51",
+  "Boylam": "29.0155866145515",
+  "Enlem": "42.4999388733871",
+  "Hiz": "12",
+  "Plaka": "34 XX 0011"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1012",
+  "Saat": "10:24:51",
+  "Boylam": "28.9702503443726",
+  "Enlem": "42.5119683835591",
+  "Hiz": "25",
+  "Plaka": "34 XX 0012"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5013",
+  "Saat": "10:24:51",
+  "Boylam": "29.0284855916437",
+  "Enlem": "42.5001189041995",
+  "Hiz": "12",
+  "Plaka": "34 XX 0013"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-014",
+  "Saat": "22:45:50",
+  "Boylam": "29.0296596942055",
+  "Enlem": "42.5115118527863",
+  "Hiz": "25",
+  "Plaka": "34 XX 0014"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1015",
+  "Saat": "10:24:04",
+  "Boylam": "28.9986038009114",
+  "Enlem": "42.4999539035697",
+  "Hiz": "38",
+  "Plaka": "34 XX 0015"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5016",
+  "Saat": "10:23:28",
+  "Boylam": "29.0438060043757",
+  "Enlem": "42.5208459639025",
+  "Hiz": "0",
+  "Plaka": "34 XX 0016"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-017",
+  "Saat": "06:15:07",
+  "Boylam": "29.0295395580610",
+  "Enlem": "42.5342558093755",
+  "Hiz": "25",
+  "Plaka": "34 XX 0017"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1018",
+  "Saat": "10:23:00",
+  "Boylam": "29.0299100890198",
+  "Enlem": "42.5004468052225",
+  "Hiz": "0",
+  "Plaka": "34 XX 0018"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5019",
+  "Saat": "10:23:38",
+  "Boylam": "28.9728129877635",
+  "Enlem": "42.4999608628732",
+  "Hiz": "38",
+  "Plaka": "34 XX 0019"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-020",
+  "Saat": "10:24:32",
+  "Boylam": "28.9385578843971",
+  "Enlem": "42.4998339953370",
+  "Hiz": "12",
+  "Plaka": "34 XX 0020"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1021",
+  "Saat": "03:24:56",
+  "Boylam": "29.0392087015319",
+  "Enlem": "42.4866629581038",
+  "Hiz": "0",
+  "Plaka": "34 XX 0021"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5022",
+  "Saat": "10:23:32",
+  "Boylam": "29.0296051171433",
+  "Enlem": "42.5115222446254",
+  "Hiz": "12",
+  "Plaka": "34 XX 0022"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-023",
+  "Saat": "10:24:36",
+  "Boylam": "28.9761353778274",
+  "Enlem": "42.5000555750967",
+  "Hiz": "25",
+  "Plaka": "34 XX 0023"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1024",
+  "Saat": "10:23:43",
+  "Boylam": "28.9665589708346",
+  "Enlem": "42.4705598032172",
+  "Hiz": "38",
+  "Plaka": "34 XX 0024"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5025",
+  "Saat": "10:23:28",
+  "Boylam": "28.9767616784405",
+  "Enlem": "42.5000250279937",
+  "Hiz": "38",
+  "Plaka": "34 XX 0025"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-026",
+  "Saat": "10:23:50",
+  "Boylam": "28.9965022369952",
+  "Enlem": "42.4999850779130",
+  "Hiz": "25",
+  "Plaka": "34 XX 0026"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1027",
+  "Saat": "10:24:55",
+  "Boylam": "28.9667318477824",
+  "Enlem": "42.4714383147554",
+  "Hiz": "0",
+  "Plaka": "34 XX 0027"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5028",
+  "Saat": "10:24:18",
+  "Boylam": "28.9717403930303",
+  "Enlem": "42.5000528693806",
+  "Hiz": "12",
+  "Plaka": "34 XX 0028"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-029",
+  "Saat": "10:24:52",
+  "Boylam": "28.9666184813772",
+  "Enlem": "42.4953009019205",
+  "Hiz": "0",
+  "Plaka": "34 XX 0029"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1030",
+  "Saat": "10:24:34",
+  "Boylam": "29.0445100842977",
+  "Enlem": "42.4999520139277",
+  "Hiz": "38",
+  "Plaka": "34 XX 0030"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5031",
+  "Saat": "10:23:07",
+  "Boylam": "29.0499541201884",
+  "Enlem": "42.4766704870390",
+  "Hiz": "25",
+  "Plaka": "34 XX 0031"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-032",
+  "Saat": "10:24:42",
+  "Boylam": "29.0149163535696",
+  "Enlem": "42.4999765465621",
+  "Hiz": "25",
+  "Plaka": "34 XX 0032"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1033",
+  "Saat": "10:23:48",
+  "Boylam": "28.9572836656965",
+  "Enlem": "42.4703484773879",
+  "Hiz": "0",
+  "Plaka": "34 XX 0033"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5034",
+  "Saat": "10:23:18",
+  "Boylam": "29.0211469385008",
+  "Enlem": "42.5000437481490",
+  "Hiz": "0",
+  "Plaka": "34 XX 0034"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-035",
+  "Saat": "10:24:26",
+  "Boylam": "28.9667741642600",
+  "Enlem": "42.4859889155255",
+  "Hiz": "0",
+  "Plaka": "34 XX 0035"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1036",
+  "Saat": "10:24:20",
+  "Boylam": "28.9554951467211",
+  "Enlem": "42.4674386056370",
+  "Hiz": "12",
+  "Plaka": "34 XX 0036"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5037",
+  "Saat": "10:23:43",
+  "Boylam": "29.0297267401174",
+  "Enlem": "42.5241484878091",
+  "Hiz": "0",
+  "Plaka": "34 XX 0037"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-038",
+  "Saat": "10:24:56",
+  "Boylam": "28.9880856950584",
+  "Enlem": "42.4999750464367",
+  "Hiz": "0",
+  "Plaka": "34 XX 0038"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1039",
+  "Saat": "10:23:19",
+  "Boylam": "29.0296904272855",
+  "Enlem": "42.5061342269216",
+  "Hiz": "12",
+  "Plaka": "34 XX 0039"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5040",
+  "Saat": "10:23:46",
+  "Boylam": "28.9923600424682",
+  "Enlem": "42.5000259226990",
+  "Hiz": "0",
+  "Plaka": "34 XX 0040"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-041",
+  "Saat": "10:24:01",
+  "Boylam": "29.0160099255186",
+  "Enlem": "42.5000285531153",
+  "Hiz": "12",
+  "Plaka": "34 XX 0041"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1042",
+  "Saat": "10:23:49",
+  "Boylam": "28.9666131908575",
+  "Enlem": "42.4996777290787",
+  "Hiz": "0",
+  "Plaka": "34 XX 0042"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5043",
+  "Saat": "10:24:56",
+  "Boylam": "29.0014455920920",
+  "Enlem": "42.4998384276900",
+  "Hiz": "0",
+  "Plaka": "34 XX 0043"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-044",
+  "Saat": "10:24:08",
+  "Boylam": "28.9668053178868",
+  "Enlem": "42.4812776951175",
+  "Hiz": "38",
+  "Plaka": "34 XX 0044"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1045",
+  "Saat": "10:24:21",
+  "Boylam": "28.9667963142386",
+  "Enlem": "42.4673940397828",
+  "Hiz": "38",
+  "Plaka": "34 XX 0045"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5046",
+  "Saat": "10:23:14",
+  "Boylam": "29.0504884015836",
+  "Enlem": "42.5207105429328",
+  "Hiz": "38",
+  "Plaka": "34 XX 0046"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-047",
+  "Saat": "10:23:35",
+  "Boylam": "29.0500813237680",
+  "Enlem": "42.4814727067876",
+  "Hiz": "0",
+  "Plaka": "34 XX 0047"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1048",
+  "Saat": "10:24:50",
+  "Boylam": "28.9473953394894",
+  "Enlem": "42.5000639507879",
+  "Hiz": "38",
+  "Plaka": "34 XX 0048"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5049",
+  "Saat": "10:24:52",
+  "Boylam": "28.9553869081704",
+  "Enlem": "42.4999661056858",
+  "Hiz": "25",
+  "Plaka": "34 XX 0049"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-050",
+  "Saat": "10:24:08",
+  "Boylam": "29.0392502085011",
+  "Enlem": "42.4882658078768",
+  "Hiz": "38",
+  "Plaka": "34 XX 0050"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1051",
+  "Saat": "10:24:36",
+  "Boylam": "28.9383938547702",
+  "Enlem": "42.4674391580314",
+  "Hiz": "0",
+  "Plaka": "34 XX 0051"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5052",
+  "Saat": "10:23:32",
+  "Boylam": "28.9847028902112",
+  "Enlem": "42.4999774688336",
+  "Hiz": "0",
+  "Plaka": "34 XX 0052"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-053",
+  "Saat": "10:23:10",
+  "Boylam": "29.0296533309292",
+  "Enlem": "42.5150596472857",
+  "Hiz": "0",
+  "Plaka": "34 XX 0053"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1054",
+  "Saat": "10:23:54",
+  "Boylam": "29.0124356945960",
+  "Enlem": "42.5001708044694",
+  "Hiz": "25",
+  "Plaka": "34 XX 0054"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5055",
+  "Saat": "10:23:46",
+  "Boylam": "28.9701295866199",
+  "Enlem": "42.5302974624595",
+  "Hiz": "25",
+  "Plaka": "34 XX 0055"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-056",
+  "Saat": "10:23:53",
+  "Boylam": "28.9701809696024",
+  "Enlem": "42.4675321075358",
+  "Hiz": "0",
+  "Plaka": "34 XX 0056"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1057",
+  "Saat": "10:23:06",
+  "Boylam": "29.0088598120149",
+  "Enlem": "42.5000460655474",
+  "Hiz": "0",
+  "Plaka": "34 XX 0057"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5058",
+  "Saat": "10:24:41",
+  "Boylam": "29.0393007825672",
+  "Enlem": "42.4757734172939",
+  "Hiz": "0",
+  "Plaka": "34 XX 0058"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-059",
+  "Saat": "10:24:43",
+  "Boylam": "29.0099620762285",
+  "Enlem": "42.5000008147918",
+  "Hiz": "12",
+  "Plaka": "34 XX 0059"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1060",
+  "Saat": "10:24:16",
+  "Boylam": "29.0461591554851",
+  "Enlem": "42.5207726087968",
+  "Hiz": "38",
+  "Plaka": "34 XX 0060"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5061",
+  "Saat": "10:24:25",
+  "Boylam": "29.0498660927012",
+  "Enlem": "42.4953083040071",
+  "Hiz": "0",
+  "Plaka": "34 XX 0061"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-062",
+  "Saat": "10:24:26",
+  "Boylam": "28.9664635495759",
+  "Enlem": "42.4767348877344",
+  "Hiz": "25",
+  "Plaka": "34 XX 0062"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1063",
+  "Saat": "10:24:17",
+  "Boylam": "28.9701138289295",
+  "Enlem": "42.5106869692286",
+  "Hiz": "0",
+  "Plaka": "34 XX 0063"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5064",
+  "Saat": "10:24:14",
+  "Boylam": "29.0175299723111",
+  "Enlem": "42.4999258174462",
+  "Hiz": "0",
+  "Plaka": "34 XX 0064"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-065",
+  "Saat": "10:24:25",
+  "Boylam": "29.0051185586587",
+  "Enlem": "42.5000474530614",
+  "Hiz": "0",
+  "Plaka": "34 XX 0065"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1066",
+  "Saat": "10:23:27",
+  "Boylam": "28.9776819764953",
+  "Enlem": "42.5001049447102",
+  "Hiz": "0",
+  "Plaka": "34 XX 0066"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5067",
+  "Saat": "10:24:08",
+  "Boylam": "29.0497426273320",
+  "Enlem": "42.5208365020881",
+  "Hiz": "0",
+  "Plaka": "34 XX 0067"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-068",
+  "Saat": "10:23:02",
+  "Boylam": "29.0393462804140",
+  "Enlem": "42.4833170766460",
+  "Hiz": "0",
+  "Plaka": "34 XX 0068"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1069",
+  "Saat": "10:24:32",
+  "Boylam": "28.9703321607819",
+  "Enlem": "42.4893335572154",
+  "Hiz": "0",
+  "Plaka": "34 XX 0069"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5070",
+  "Saat": "03:09:21",
+  "Boylam": "29.0466801719694",
+  "Enlem": "42.5207121856001",
+  "Hiz": "0",
+  "Plaka": "34 XX 0070"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-071",
+  "Saat": "13:45:33",
+  "Boylam": "29.0392012582063",
+  "Enlem": "42.4884024188138",
+  "Hiz": "38",
+  "Plaka": "34 XX 0071"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1072",
+  "Saat": "10:23:30",
+  "Boylam": "28.9585411025748",
+  "Enlem": "42.4702307435792",
+  "Hiz": "38",
+  "Plaka": "34 XX 0072"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5073",
+  "Saat": "10:24:53",
+  "Boylam": "29.0297062348551",
+  "Enlem": "42.5012391675295",
+  "Hiz": "0",
+  "Plaka": "34 XX 0073"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-074",
+  "Saat": "10:24:12",
+  "Boylam": "29.0110126403083",
+  "Enlem": "42.5000692254754",
+  "Hiz": "0",
+  "Plaka": "34 XX 0074"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1075",
+  "Saat": "10:24:55",
+  "Boylam": "29.0079312346431",
+  "Enlem": "42.4999311101526",
+  "Hiz": "0",
+  "Plaka": "34 XX 0075"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5076",
+  "Saat": "10:24:31",
+  "Boylam": "29.0562871368555",
+  "Enlem": "42.5207004461608",
+  "Hiz": "0",
+  "Plaka": "34 XX 0076"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-077",
+  "Saat": "10:24:55",
+  "Boylam": "29.0287227759065",
+  "Enlem": "42.5000492864030",
+  "Hiz": "25",
+  "Plaka": "34 XX 0077"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1078",
+  "Saat": "07:13:27",
+  "Boylam": "29.0270917109572",
+  "Enlem": "42.4998975430861",
+  "Hiz": "25",
+  "Plaka": "34 XX 0078"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5079",
+  "Saat": "10:24:08",
+  "Boylam": "28.9960648018085",
+  "Enlem": "42.4999375156036",
+  "Hiz": "25",
+  "Plaka": "34 XX 0079"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-080",
+  "Saat": "10:23:09",
+  "Boylam": "29.0279307540235",
+  "Enlem": "42.4999184254463",
+  "Hiz": "25",
+  "Plaka": "34 XX 0080"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1081",
+  "Saat": "10:23:51",
+  "Boylam": "29.0368775166256",
+  "Enlem": "42.5001099940718",
+  "Hiz": "38",
+  "Plaka": "34 XX 0081"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5082",
+  "Saat": "10:24:08",
+  "Boylam": "28.9701826594969",
+  "Enlem": "42.4814493245501",
+  "Hiz": "12",
+  "Plaka": "34 XX 0082"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-083",
+  "Saat": "10:24:34",
+  "Boylam": "28.9667371169912",
+  "Enlem": "42.4752886124139",
+  "Hiz": "0",
+  "Plaka": "34 XX 0083"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1084",
+  "Saat": "10:24:09",
+  "Boylam": "28.9606892512130",
+  "Enlem": "42.5000767587640",
+  "Hiz": "0",
+  "Plaka": "34 XX 0084"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5085",
+  "Saat": "18:54:45",
+  "Boylam": "29.0341211565644",
+  "Enlem": "42.5000025119250",
+  "Hiz": "38",
+  "Plaka": "34 XX 0085"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-086",
+  "Saat": "10:23:27",
+  "Boylam": "28.9783581539178",
+  "Enlem": "42.5000169096087",
+  "Hiz": "38",
+  "Plaka": "34 XX 0086"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1087",
+  "Saat": "10:24:13",
+  "Boylam": "28.9702865522619",
+  "Enlem": "42.5123250371694",
+  "Hiz": "0",
+  "Plaka": "34 XX 0087"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5088",
+  "Saat": "10:24:45",
+  "Boylam": "29.0003579351908",
+  "Enlem": "42.4999053738164",
+  "Hiz": "0",
+  "Plaka": "34 XX 0088"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-089",
+  "Saat": "10:23:56",
+  "Boylam": "29.0266471679819",
+  "Enlem": "42.5000723140858",
+  "Hiz": "0",
+  "Plaka": "34 XX 0089"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1090",
+  "Saat": "10:23:07",
+  "Boylam": "29.0501408097628",
+  "Enlem": "42.4877766927607",
+  "Hiz": "0",
+  "Plaka": "34 XX 0090"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5091",
+  "Saat": "10:23:35",
+  "Boylam": "28.9668457656454",
+  "Enlem": "42.5001837589949",
+  "Hiz": "0",
+  "Plaka": "34 XX 0091"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-092",
+  "Saat": "10:24:53",
+  "Boylam": "28.9714805776903",
+  "Enlem": "42.5000084373987",
+  "Hiz": "0",
+  "Plaka": "34 XX 0092"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1093",
+  "Saat": "10:24:29",
+  "Boylam": "28.9702897790078",
+  "Enlem": "42.5360590325719",
+  "Hiz": "12",
+  "Plaka": "34 XX 0093"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5094",
+  "Saat": "10:23:29",
+  "Boylam": "29.0297109966003",
+  "Enlem": "42.5248507343269",
+  "Hiz": "12",
+  "Plaka": "34 XX 0094"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-095",
+  "Saat": "10:24:18",
+  "Boylam": "28.9985464155218",
+  "Enlem": "42.4998553701636",
+  "Hiz": "0",
+  "Plaka": "34 XX 0095"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1096",
+  "Saat": "10:24:51",
+  "Boylam": "28.9704622398339",
+  "Enlem": "42.4990641262832",
+  "Hiz": "38",
+  "Plaka": "34 XX 0096"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5097",
+  "Saat": "10:23:06",
+  "Boylam": "28.9855441664601",
+  "Enlem": "42.4999881035753",
+  "Hiz": "12",
+  "Plaka": "34 XX 0097"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-098",
+  "Saat": "02:48:38",
+  "Boylam": "29.0297699973250",
+  "Enlem": "42.5113916058737",
+  "Hiz": "25",
+  "Plaka": "34 XX 0098"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1099",
+  "Saat": "10:24:15",
+  "Boylam": "28.9703031677110",
+  "Enlem": "42.4794988115494",
+  "Hiz": "0",
+  "Plaka": "34 XX 0099"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5100",
+  "Saat": "10:24:02",
+  "Boylam": "28.9724664613014",
+  "Enlem": "42.5000574775549",
+  "Hiz": "12",
+  "Plaka": "34 XX 0100"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-101",
+  "Saat": "10:24:30",
+  "Boylam": "28.9751742671113",
+  "Enlem": "42.5000524939934",
+  "Hiz": "25",
+  "Plaka": "34 XX 0101"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1102",
+  "Saat": "10:23:18",
+  "Boylam": "28.9849677803079",
+  "Enlem": "42.5001292360092",
+  "Hiz": "0",
+  "Plaka": "34 XX 0102"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5103",
+  "Saat": "19:55:33",
+  "Boylam": "29.0295980311653",
+  "Enlem": "42.5105909033832",
+  "Hiz": "0",
+  "Plaka": "34 XX 0103"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-104",
+  "Saat": "10:24:25",
+  "Boylam": "28.9738925416802",
+  "Enlem": "42.4998983792107",
+  "Hiz": "0",
+  "Plaka": "34 XX 0104"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1105",
+  "Saat": "10:23:16",
+  "Boylam": "28.9699898529281",
+  "Enlem": "42.4697299360586",
+  "Hiz": "0",
+  "Plaka": "34 XX 0105"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5106",
+  "Saat": "10:23:45",
+  "Boylam": "29.0453518985213",
+  "Enlem": "42.5208319345642",
+  "Hiz": "38",
+  "Plaka": "34 XX 0106"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-107",
+  "Saat": "10:24:53",
+  "Boylam": "28.9561608078142",
+  "Enlem": "42.4674258711255",
+  "Hiz": "25",
+  "Plaka": "34 XX 0107"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1108",
+  "Saat": "10:24:03",
+  "Boylam": "29.0299858119840",
+  "Enlem": "42.5283758835134",
+  "Hiz": "0",
+  "Plaka": "34 XX 0108"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5109",
+  "Saat": "10:23:30",
+  "Boylam": "29.0298232787882",
+  "Enlem": "42.5114028864263",
+  "Hiz": "0",
+  "Plaka": "34 XX 0109"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-110",
+  "Saat": "10:23:31",
+  "Boylam": "28.9586558797923",
+  "Enlem": "42.4673837711832",
+  "Hiz": "0",
+  "Plaka": "34 XX 0110"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1111",
+  "Saat": "13:24:35",
+  "Boylam": "29.0297209941731",
+  "Enlem": "42.5153571535171",
+  "Hiz": "0",
+  "Plaka": "34 XX 0111"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5112",
+  "Saat": "10:24:25",
+  "Boylam": "28.9752392714212",
+  "Enlem": "42.5000539232663",
+  "Hiz": "0",
+  "Plaka": "34 XX 0112"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-113",
+  "Saat": "10:23:52",
+  "Boylam": "28.9874599003092",
+  "Enlem": "42.5000037991617",
+  "Hiz": "12",
+  "Plaka": "34 XX 0113"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1114",
+  "Saat": "10:23:52",
+  "Boylam": "29.0287342298371",
+  "Enlem": "42.5000854926045",
+  "Hiz": "12",
+  "Plaka": "34 XX 0114"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5115",
+  "Saat": "10:24:05",
+  "Boylam": "28.9441413733200",
+  "Enlem": "42.4674336591199",
+  "Hiz": "38",
+  "Plaka": "34 XX 0115"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-116",
+  "Saat": "10:24:38",
+  "Boylam": "29.0121405493566",
+  "Enlem": "42.5000790140782",
+  "Hiz": "38",
+  "Plaka": "34 XX 0116"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1117",
+  "Saat": "10:23:45",
+  "Boylam": "28.9663907458925",
+  "Enlem": "42.4925333873673",
+  "Hiz": "12",
+  "Plaka": "34 XX 0117"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5118",
+  "Saat": "10:24:07",
+  "Boylam": "29.0295054120609",
+  "Enlem": "42.5012643337672",
+  "Hiz": "0",
+  "Plaka": "34 XX 0118"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-119",
+  "Saat": "10:23:28",
+  "Boylam": "28.9387987636047",
+  "Enlem": "42.4701386533131",
+  "Hiz": "25",
+  "Plaka": "34 XX 0119"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1120",
+  "Saat": "10:23:06",
+  "Boylam": "29.0510508386068",
+  "Enlem": "42.5208844497119",
+  "Hiz": "0",
+  "Plaka": "34 XX 0120"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5121",
+  "Saat": "10:24:46",
+  "Boylam": "29.0151382122883",
+  "Enlem": "42.5000333959621",
+  "Hiz": "0",
+  "Plaka": "34 XX 0121"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-122",
+  "Saat": "10:23:06",
+  "Boylam": "28.9971146568434",
+  "Enlem": "42.4999363850891",
+  "Hiz": "25",
+  "Plaka": "34 XX 0122"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1123",
+  "Saat": "10:24:14",
+  "Boylam": "28.9703324072912",
+  "Enlem": "42.4709479956972",
+  "Hiz": "38",
+  "Plaka": "34 XX 0123"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5124",
+  "Saat": "10:24:13",
+  "Boylam": "29.0327468149933",
+  "Enlem": "42.5208547617024",
+  "Hiz": "25",
+  "Plaka": "34 XX 0124"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-125",
+  "Saat": "10:24:15",
+  "Boylam": "29.0451630620590",
+  "Enlem": "42.5207880738782",
+  "Hiz": "0",
+  "Plaka": "34 XX 0125"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1126",
+  "Saat": "10:24:42",
+  "Boylam": "28.9310235849419",
+  "Enlem": "42.4999629567539",
+  "Hiz": "25",
+  "Plaka": "34 XX 0126"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5127",
+  "Saat": "09:47:02",
+  "Boylam": "28.9829232763157",
+  "Enlem": "42.5000674169598",
+  "Hiz": "25",
+  "Plaka": "34 XX 0127"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-128",
+  "Saat": "10:24:51",
+  "Boylam": "28.9959916883349",
+  "Enlem": "42.4999501244092",
+  "Hiz": "38",
+  "Plaka": "34 XX 0128"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1129",
+  "Saat": "10:24:33",
+  "Boylam": "28.9521971283409",
+  "Enlem": "42.5000652247778",
+  "Hiz": "12",
+  "Plaka": "34 XX 0129"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5130",
+  "Saat": "10:24:22",
+  "Boylam": "29.0256960977936",
+  "Enlem": "42.4999140139436",
+  "Hiz": "38",
+  "Plaka": "34 XX 0130"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-131",
+  "Saat": "10:23:27",
+  "Boylam": "28.9573622145858",
+  "Enlem": "42.4675249222809",
+  "Hiz": "25",
+  "Plaka": "34 XX 0131"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1132",
+  "Saat": "10:24:07",
+  "Boylam": "29.0170094443743",
+  "Enlem": "42.4999352015123",
+  "Hiz": "12",
+  "Plaka": "34 XX 0132"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5133",
+  "Saat": "10:24:19",
+  "Boylam": "28.9840988945963",
+  "Enlem": "42.4999953729706",
+  "Hiz": "0",
+  "Plaka": "34 XX 0133"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-134",
+  "Saat": "10:24:06",
+  "Boylam": "28.9577957725810",
+  "Enlem": "42.4673135180277",
+  "Hiz": "38",
+  "Plaka": "34 XX 0134"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1135",
+  "Saat": "10:24:38",
+  "Boylam": "28.9693171584550",
+  "Enlem": "42.4675681773628",
+  "Hiz": "0",
+  "Plaka": "34 XX 0135"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5136",
+  "Saat": "10:23:35",
+  "Boylam": "29.0297665311158",
+  "Enlem": "42.5226354203584",
+  "Hiz": "12",
+  "Plaka": "34 XX 0136"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-137",
+  "Saat": "10:24:31",
+  "Boylam": "28.9553148778878",
+  "Enlem": "42.4700680253105",
+  "Hiz": "0",
+  "Plaka": "34 XX 0137"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1138",
+  "Saat": "10:24:40",
+  "Boylam": "29.0088828828186",
+  "Enlem": "42.4997162223401",
+  "Hiz": "0",
+  "Plaka": "34 XX 0138"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5139",
+  "Saat": "10:23:00",
+  "Boylam": "29.0296454955690",
+  "Enlem": "42.5080845835559",
+  "Hiz": "0",
+  "Plaka": "34 XX 0139"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-140",
+  "Saat": "10:24:48",
+  "Boylam": "28.9668574518155",
+  "Enlem": "42.4998644796443",
+  "Hiz": "0",
+  "Plaka": "34 XX 0140"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1141",
+  "Saat": "10:24:54",
+  "Boylam": "29.0394380209125",
+  "Enlem": "42.4779787405426",
+  "Hiz": "25",
+  "Plaka": "34 XX 0141"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5142",
+  "Saat": "10:24:02",
+  "Boylam": "28.9629408353526",
+  "Enlem": "42.4999115804600",
+  "Hiz": "25",
+  "Plaka": "34 XX 0142"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-143",
+  "Saat": "10:23:45",
+  "Boylam": "29.0103333482508",
+  "Enlem": "42.5001291276724",
+  "Hiz": "38",
+  "Plaka": "34 XX 0143"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1144",
+  "Saat": "10:23:55",
+  "Boylam": "29.0393154950822",
+  "Enlem": "42.4828769966460",
+  "Hiz": "25",
+  "Plaka": "34 XX 0144"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5145",
+  "Saat": "10:23:42",
+  "Boylam": "29.0500376538664",
+  "Enlem": "42.4714333287454",
+  "Hiz": "0",
+  "Plaka": "34 XX 0145"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-146",
+  "Saat": "10:24:55",
+  "Boylam": "29.0294873301533",
+  "Enlem": "42.4999276853061",
+  "Hiz": "12",
+  "Plaka": "34 XX 0146"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1147",
+  "Saat": "10:24:47",
+  "Boylam": "28.9904127232906",
+  "Enlem": "42.4999676106699",
+  "Hiz": "0",
+  "Plaka": "34 XX 0147"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5148",
+  "Saat": "00:55:45",
+  "Boylam": "29.0298672684424",
+  "Enlem": "42.5166483786762",
+  "Hiz": "0",
+  "Plaka": "34 XX 0148"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-149",
+  "Saat": "10:24:00",
+  "Boylam": "28.9589420970548",
+  "Enlem": "42.4674880071991",
+  "Hiz": "0",
+  "Plaka": "34 XX 0149"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1150",
+  "Saat": "10:24:06",
+  "Boylam": "29.0499960344504",
+  "Enlem": "42.4793721427429",
+  "Hiz": "38",
+  "Plaka": "34 XX 0150"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5151",
+  "Saat": "10:23:06",
+  "Boylam": "28.9703299271905",
+  "Enlem": "42.4825502031311",
+  "Hiz": "0",
+  "Plaka": "34 XX 0151"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-152",
+  "Saat": "10:24:26",
+  "Boylam": "28.9700540255536",
+  "Enlem": "42.5333248424973",
+  "Hiz": "0",
+  "Plaka": "34 XX 0152"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1153",
+  "Saat": "10:23:38",
+  "Boylam": "29.0393668953024",
+  "Enlem": "42.4864561222804",
+  "Hiz": "12",
+  "Plaka": "34 XX 0153"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5154",
+  "Saat": "10:23:50",
+  "Boylam": "28.9505272569945",
+  "Enlem": "42.4674146240543",
+  "Hiz": "0",
+  "Plaka": "34 XX 0154"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-155",
+  "Saat": "10:24:33",
+  "Boylam": "29.0298034665487",
+  "Enlem": "42.5161668851262",
+  "Hiz": "25",
+  "Plaka": "34 XX 0155"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1156",
+  "Saat": "10:23:12",
+  "Boylam": "28.9667763124704",
+  "Enlem": "42.4781252804240",
+  "Hiz": "12",
+  "Plaka": "34 XX 0156"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5157",
+  "Saat": "10:24:36",
+  "Boylam": "28.9702104732833",
+  "Enlem": "42.5281165133250",
+  "Hiz": "38",
+  "Plaka": "34 XX 0157"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-158",
+  "Saat": "17:35:07",
+  "Boylam": "29.0253195580568",
+  "Enlem": "42.5000728291446",
+  "Hiz": "25",
+  "Plaka": "34 XX 0158"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1159",
+  "Saat": "10:23:10",
+  "Boylam": "28.9701466464721",
+  "Enlem": "42.4854115016456",
+  "Hiz": "0",
+  "Plaka": "34 XX 0159"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5160",
+  "Saat": "10:24:23",
+  "Boylam": "28.9835130754721",
+  "Enlem": "42.4999260471808",
+  "Hiz": "0",
+  "Plaka": "34 XX 0160"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-161",
+  "Saat": "10:23:39",
+  "Boylam": "28.9667846279267",
+  "Enlem": "42.4829124715309",
+  "Hiz": "0",
+  "Plaka": "34 XX 0161"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1162",
+  "Saat": "10:24:40",
+  "Boylam": "29.0296156686663",
+  "Enlem": "42.5330418463952",
+  "Hiz": "0",
+  "Plaka": "34 XX 0162"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5163",
+  "Saat": "10:23:13",
+  "Boylam": "28.9493779708002",
+  "Enlem": "42.5000484072701",
+  "Hiz": "0",
+  "Plaka": "34 XX 0163"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-164",
+  "Saat": "10:24:19",
+  "Boylam": "29.0284908263049",
+  "Enlem": "42.4999242773863",
+  "Hiz": "0",
+  "Plaka": "34 XX 0164"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1165",
+  "Saat": "10:23:34",
+  "Boylam": "29.0297276238262",
+  "Enlem": "42.5243476672492",
+  "Hiz": "0",
+  "Plaka": "34 XX 0165"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5166",
+  "Saat": "10:24:31",
+  "Boylam": "29.0298014285547",
+  "Enlem": "42.5323647167887",
+  "Hiz": "25",
+  "Plaka": "34 XX 0166"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-167",
+  "Saat": "21:36:45",
+  "Boylam": "29.0355502679748",
+  "Enlem": "42.4999715838618",
+  "Hiz": "12",
+  "Plaka": "34 XX 0167"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1168",
+  "Saat": "10:23:34",
+  "Boylam": "28.9727978062041",
+  "Enlem": "42.5000450749728",
+  "Hiz": "0",
+  "Plaka": "34 XX 0168"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5169",
+  "Saat": "10:23:27",
+  "Boylam": "28.9575987167537",
+  "Enlem": "42.4999679107544",
+  "Hiz": "12",
+  "Plaka": "34 XX 0169"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-170",
+  "Saat": "10:24:07",
+  "Boylam": "29.0108669365541",
+  "Enlem": "42.5000112292243",
+  "Hiz": "38",
+  "Plaka": "34 XX 0170"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1171",
+  "Saat": "10:23:17",
+  "Boylam": "28.9318949672926",
+  "Enlem": "42.5000605038490",
+  "Hiz": "0",
+  "Plaka": "34 XX 0171"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5172",
+  "Saat": "10:24:22",
+  "Boylam": "28.9702730805867",
+  "Enlem": "42.5322271997300",
+  "Hiz": "0",
+  "Plaka": "34 XX 0172"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-173",
+  "Saat": "10:24:11",
+  "Boylam": "29.0393327897413",
+  "Enlem": "42.4745548915468",
+  "Hiz": "0",
+  "Plaka": "34 XX 0173"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1174",
+  "Saat": "10:24:24",
+  "Boylam": "28.9703021810245",
+  "Enlem": "42.5011429279380",
+  "Hiz": "0",
+  "Plaka": "34 XX 0174"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5175",
+  "Saat": "10:24:16",
+  "Boylam": "28.9730172607660",
+  "Enlem": "42.4998940834937",
+  "Hiz": "0",
+  "Plaka": "34 XX 0175"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-176",
+  "Saat": "10:23:54",
+  "Boylam": "28.9667462578442",
+  "Enlem": "42.4869006181595",
+  "Hiz": "0",
+  "Plaka": "34 XX 0176"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1177",
+  "Saat": "10:24:39",
+  "Boylam": "28.9551505446698",
+  "Enlem": "42.5000143032756",
+  "Hiz": "12",
+  "Plaka": "34 XX 0177"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5178",
+  "Saat": "10:24:44",
+  "Boylam": "28.9703258045145",
+  "Enlem": "42.5176751636286",
+  "Hiz": "0",
+  "Plaka": "34 XX 0178"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-179",
+  "Saat": "10:23:48",
+  "Boylam": "28.9703351019948",
+  "Enlem": "42.4806348253160",
+  "Hiz": "12",
+  "Plaka": "34 XX 0179"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1180",
+  "Saat": "10:23:45",
+  "Boylam": "29.0392318232204",
+  "Enlem": "42.4948154003470",
+  "Hiz": "0",
+  "Plaka": "34 XX 0180"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5181",
+  "Saat": "10:23:16",
+  "Boylam": "28.9666080174834",
+  "Enlem": "42.4840789980861",
+  "Hiz": "25",
+  "Plaka": "34 XX 0181"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-182",
+  "Saat": "10:24:17",
+  "Boylam": "28.9271885239671",
+  "Enlem": "42.5000486520184",
+  "Hiz": "12",
+  "Plaka": "34 XX 0182"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1183",
+  "Saat": "10:23:25",
+  "Boylam": "28.9703765458090",
+  "Enlem": "42.4749713784477",
+  "Hiz": "0",
+  "Plaka": "34 XX 0183"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5184",
+  "Saat": "10:23:03",
+  "Boylam": "29.0214998181144",
+  "Enlem": "42.4999963766358",
+  "Hiz": "0",
+  "Plaka": "34 XX 0184"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-185",
+  "Saat": "10:23:37",
+  "Boylam": "29.0078069671676",
+  "Enlem": "42.4999881677284",
+  "Hiz": "0",
+  "Plaka": "34 XX 0185"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1186",
+  "Saat": "10:23:14",
+  "Boylam": "28.9703043146533",
+  "Enlem": "42.5083095280564",
+  "Hiz": "0",
+  "Plaka": "34 XX 0186"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5187",
+  "Saat": "10:24:28",
+  "Boylam": "29.0135922431825",
+  "Enlem": "42.5000668596493",
+  "Hiz": "38",
+  "Plaka": "34 XX 0187"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-188",
+  "Saat": "03:19:25",
+  "Boylam": "28.9568309646339",
+  "Enlem": "42.4674153530468",
+  "Hiz": "0",
+  "Plaka": "34 XX 0188"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1189",
+  "Saat": "10:23:03",
+  "Boylam": "29.0460028402414",
+  "Enlem": "42.5208075642196",
+  "Hiz": "0",
+  "Plaka": "34 XX 0189"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5190",
+  "Saat": "10:23:48",
+  "Boylam": "29.0084756997418",
+  "Enlem": "42.5000002084659",
+  "Hiz": "12",
+  "Plaka": "34 XX 0190"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-191",
+  "Saat": "10:23:02",
+  "Boylam": "28.9603340194087",
+  "Enlem": "42.4674360612721",
+  "Hiz": "0",
+  "Plaka": "34 XX 0191"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1192",
+  "Saat": "10:24:30",
+  "Boylam": "28.9782239521489",
+  "Enlem": "42.5000333515995",
+  "Hiz": "0",
+  "Plaka": "34 XX 0192"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5193",
+  "Saat": "10:23:13",
+  "Boylam": "28.9594812041835",
+  "Enlem": "42.4999695776207",
+  "Hiz": "25",
+  "Plaka": "34 XX 0193"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-194",
+  "Saat": "04:31:43",
+  "Boylam": "28.9702996269104",
+  "Enlem": "42.4792098656869",
+  "Hiz": "0",
+  "Plaka": "34 XX 0194"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1195",
+  "Saat": "10:23:18",
+  "Boylam": "28.9701925597202",
+  "Enlem": "42.5221794377675",
+  "Hiz": "12",
+  "Plaka": "34 XX 0195"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5196",
+  "Saat": "10:24:03",
+  "Boylam": "29.0147160476164",
+  "Enlem": "42.5000135601400",
+  "Hiz": "12",
+  "Plaka": "34 XX 0196"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-197",
+  "Saat": "10:24:50",
+  "Boylam": "29.0392911645237",
+  "Enlem": "42.4661773088784",
+  "Hiz": "25",
+  "Plaka": "34 XX 0197"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1198",
+  "Saat": "10:23:08",
+  "Boylam": "29.0500464832737",
+  "Enlem": "42.4727606085481",
+  "Hiz": "0",
+  "Plaka": "34 XX 0198"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5199",
+  "Saat": "10:23:24",
+  "Boylam": "28.9933373084484",
+  "Enlem": "42.4999882345308",
+  "Hiz": "0",
+  "Plaka": "34 XX 0199"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-200",
+  "Saat": "10:23:36",
+  "Boylam": "28.9666718757501",
+  "Enlem": "42.4750534711947",
+  "Hiz": "0",
+  "Plaka": "34 XX 0200"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1201",
+  "Saat": "10:24:09",
+  "Boylam": "28.9408925756815",
+  "Enlem": "42.4700184841191",
+  "Hiz": "38",
+  "Plaka": "34 XX 0201"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5202",
+  "Saat": "10:24:44",
+  "Boylam": "28.9431878857635",
+  "Enlem": "42.4702261608509",
+  "Hiz": "0",
+  "Plaka": "34 XX 0202"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-203",
+  "Saat": "10:24:00",
+  "Boylam": "29.0527323696383",
+  "Enlem": "42.5209187627175",
+  "Hiz": "0",
+  "Plaka": "34 XX 0203"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1204",
+  "Saat": "10:23:14",
+  "Boylam": "29.0186362461843",
+  "Enlem": "42.5000235154784",
+  "Hiz": "38",
+  "Plaka": "34 XX 0204"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5205",
+  "Saat": "10:24:46",
+  "Boylam": "28.9667349649625",
+  "Enlem": "42.4978582466741",
+  "Hiz": "0",
+  "Plaka": "34 XX 0205"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-206",
+  "Saat": "10:23:41",
+  "Boylam": "29.0003978838455",
+  "Enlem": "42.4999600327946",
+  "Hiz": "25",
+  "Plaka": "34 XX 0206"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1207",
+  "Saat": "10:23:12",
+  "Boylam": "28.9562476863596",
+  "Enlem": "42.4700813657842",
+  "Hiz": "25",
+  "Plaka": "34 XX 0207"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5208",
+  "Saat": "10:24:48",
+  "Boylam": "29.0218689217617",
+  "Enlem": "42.5000044510610",
+  "Hiz": "38",
+  "Plaka": "34 XX 0208"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-209",
+  "Saat": "10:24:49",
+  "Boylam": "29.0218598935360",
+  "Enlem": "42.5000545249244",
+  "Hiz": "12",
+  "Plaka": "34 XX 0209"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1210",
+  "Saat": "10:24:07",
+  "Boylam": "28.9477772549165",
+  "Enlem": "42.5000115773742",
+  "Hiz": "0",
+  "Plaka": "34 XX 0210"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5211",
+  "Saat": "10:24:04",
+  "Boylam": "28.9737168610521",
+  "Enlem": "42.4999098021169",
+  "Hiz": "38",
+  "Plaka": "34 XX 0211"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-212",
+  "Saat": "10:24:04",
+  "Boylam": "29.0298278657551",
+  "Enlem": "42.5112486656177",
+  "Hiz": "12",
+  "Plaka": "34 XX 0212"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1213",
+  "Saat": "10:23:49",
+  "Boylam": "28.9974368030877",
+  "Enlem": "42.5000359064337",
+  "Hiz": "0",
+  "Plaka": "34 XX 0213"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5214",
+  "Saat": "10:23:09",
+  "Boylam": "29.0297900084661",
+  "Enlem": "42.5122291675617",
+  "Hiz": "0",
+  "Plaka": "34 XX 0214"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-215",
+  "Saat": "22:07:05",
+  "Boylam": "29.0593896831951",
+  "Enlem": "42.5209057411648",
+  "Hiz": "0",
+  "Plaka": "34 XX 0215"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1216",
+  "Saat": "10:23:18",
+  "Boylam": "29.0125995596635",
+  "Enlem": "42.5000405803652",
+  "Hiz": "0",
+  "Plaka": "34 XX 0216"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5217",
+  "Saat": "10:23:52",
+  "Boylam": "29.0298066399561",
+  "Enlem": "42.5154306860156",
+  "Hiz": "0",
+  "Plaka": "34 XX 0217"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-218",
+  "Saat": "10:23:13",
+  "Boylam": "28.9574282442149",
+  "Enlem": "42.4998246950349",
+  "Hiz": "38",
+  "Plaka": "34 XX 0218"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1219",
+  "Saat": "10:24:25",
+  "Boylam": "28.9703108975227",
+  "Enlem": "42.5115067497476",
+  "Hiz": "0",
+  "Plaka": "34 XX 0219"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5220",
+  "Saat": "10:24:33",
+  "Boylam": "29.0296077513720",
+  "Enlem": "42.5082706193871",
+  "Hiz": "38",
+  "Plaka": "34 XX 0220"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-221",
+  "Saat": "10:24:53",
+  "Boylam": "29.0297907723130",
+  "Enlem": "42.5081647872171",
+  "Hiz": "0",
+  "Plaka": "34 XX 0221"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1222",
+  "Saat": "10:24:46",
+  "Boylam": "29.0151783969938",
+  "Enlem": "42.4999315482930",
+  "Hiz": "38",
+  "Plaka": "34 XX 0222"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5223",
+  "Saat": "10:24:05",
+  "Boylam": "29.0211965746378",
+  "Enlem": "42.5000376599867",
+  "Hiz": "0",
+  "Plaka": "34 XX 0223"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-224",
+  "Saat": "18:25:23",
+  "Boylam": "29.0141279315517",
+  "Enlem": "42.5000244928750",
+  "Hiz": "12",
+  "Plaka": "34 XX 0224"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1225",
+  "Saat": "10:23:13",
+  "Boylam": "28.9979605327140",
+  "Enlem": "42.5000255703768",
+  "Hiz": "25",
+  "Plaka": "34 XX 0225"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5226",
+  "Saat": "10:24:29",
+  "Boylam": "28.9703261874042",
+  "Enlem": "42.5284629622557",
+  "Hiz": "0",
+  "Plaka": "34 XX 0226"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-227",
+  "Saat": "10:24:53",
+  "Boylam": "29.0074775655867",
+  "Enlem": "42.4999612131843",
+  "Hiz": "25",
+  "Plaka": "34 XX 0227"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1228",
+  "Saat": "10:24:26",
+  "Boylam": "29.0298338264476",
+  "Enlem": "42.5196526466663",
+  "Hiz": "25",
+  "Plaka": "34 XX 0228"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5229",
+  "Saat": "10:23:30",
+  "Boylam": "28.9668468978229",
+  "Enlem": "42.4743320483500",
+  "Hiz": "0",
+  "Plaka": "34 XX 0229"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-230",
+  "Saat": "10:24:34",
+  "Boylam": "29.0055007372900",
+  "Enlem": "42.4999734875145",
+  "Hiz": "0",
+  "Plaka": "34 XX 0230"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1231",
+  "Saat": "10:24:10",
+  "Boylam": "28.9943134192406",
+  "Enlem": "42.5001067454911",
+  "Hiz": "0",
+  "Plaka": "34 XX 0231"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5232",
+  "Saat": "10:23:46",
+  "Boylam": "28.9995165128173",
+  "Enlem": "42.4999820512832",
+  "Hiz": "38",
+  "Plaka": "34 XX 0232"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-233",
+  "Saat": "10:24:26",
+  "Boylam": "29.0394648488800",
+  "Enlem": "42.4733713716104",
+  "Hiz": "38",
+  "Plaka": "34 XX 0233"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1234",
+  "Saat": "10:23:54",
+  "Boylam": "28.9434075287647",
+  "Enlem": "42.4672838387643",
+  "Hiz": "12",
+  "Plaka": "34 XX 0234"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5235",
+  "Saat": "10:23:39",
+  "Boylam": "29.0296232454583",
+  "Enlem": "42.5263838223618",
+  "Hiz": "25",
+  "Plaka": "34 XX 0235"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-236",
+  "Saat": "12:46:51",
+  "Boylam": "28.9757261422962",
+  "Enlem": "42.4999933508772",
+  "Hiz": "0",
+  "Plaka": "34 XX 0236"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1237",
+  "Saat": "10:24:27",
+  "Boylam": "29.0360415618688",
+  "Enlem": "42.5209615519508",
+  "Hiz": "12",
+  "Plaka": "34 XX 0237"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5238",
+  "Saat": "10:24:28",
+  "Boylam": "28.9589756542361",
+  "Enlem": "42.4999712693626",
+  "Hiz": "25",
+  "Plaka": "34 XX 0238"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-239",
+  "Saat": "10:24:19",
+  "Boylam": "28.9542186786347",
+  "Enlem": "42.4701893712988",
+  "Hiz": "12",
+  "Plaka": "34 XX 0239"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1240",
+  "Saat": "18:36:02",
+  "Boylam": "28.9943530294476",
+  "Enlem": "42.4998741975653",
+  "Hiz": "0",
+  "Plaka": "34 XX 0240"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5241",
+  "Saat": "10:24:37",
+  "Boylam": "29.0500709454147",
+  "Enlem": "42.4953225495597",
+  "Hiz": "0",
+  "Plaka": "34 XX 0241"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-242",
+  "Saat": "10:23:11",
+  "Boylam": "28.9870349815982",
+  "Enlem": "42.5000531426651",
+  "Hiz": "25",
+  "Plaka": "34 XX 0242"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1243",
+  "Saat": "21:08:40",
+  "Boylam": "29.0296538751701",
+  "Enlem": "42.5118584634370",
+  "Hiz": "38",
+  "Plaka": "34 XX 0243"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5244",
+  "Saat": "10:24:20",
+  "Boylam": "29.0353761492334",
+  "Enlem": "42.5208928128243",
+  "Hiz": "12",
+  "Plaka": "34 XX 0244"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-245",
+  "Saat": "10:23:27",
+  "Boylam": "28.9991078767115",
+  "Enlem": "42.5000064876340",
+  "Hiz": "0",
+  "Plaka": "34 XX 0245"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1246",
+  "Saat": "10:23:18",
+  "Boylam": "29.0392785283049",
+  "Enlem": "42.4755968180079",
+  "Hiz": "0",
+  "Plaka": "34 XX 0246"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5247",
+  "Saat": "10:24:21",
+  "Boylam": "28.9915782980934",
+  "Enlem": "42.4999063599114",
+  "Hiz": "38",
+  "Plaka": "34 XX 0247"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-248",
+  "Saat": "10:24:34",
+  "Boylam": "28.9430166467489",
+  "Enlem": "42.4673381179013",
+  "Hiz": "0",
+  "Plaka": "34 XX 0248"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1249",
+  "Saat": "10:24:02",
+  "Boylam": "28.9581570411008",
+  "Enlem": "42.4674045805869",
+  "Hiz": "0",
+  "Plaka": "34 XX 0249"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5250",
+  "Saat": "10:23:38",
+  "Boylam": "28.9949810206819",
+  "Enlem": "42.4998497724831",
+  "Hiz": "0",
+  "Plaka": "34 XX 0250"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-251",
+  "Saat": "10:24:45",
+  "Boylam": "28.9702839807518",
+  "Enlem": "42.5297106349368",
+  "Hiz": "0",
+  "Plaka": "34 XX 0251"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1252",
+  "Saat": "10:24:22",
+  "Boylam": "28.9750129357434",
+  "Enlem": "42.5000149058447",
+  "Hiz": "38",
+  "Plaka": "34 XX 0252"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5253",
+  "Saat": "05:22:18",
+  "Boylam": "28.9709547968289",
+  "Enlem": "42.4998971851207",
+  "Hiz": "25",
+  "Plaka": "34 XX 0253"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-254",
+  "Saat": "10:23:35",
+  "Boylam": "29.0295999140633",
+  "Enlem": "42.5142826715097",
+  "Hiz": "38",
+  "Plaka": "34 XX 0254"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1255",
+  "Saat": "09:11:14",
+  "Boylam": "28.9701786182504",
+  "Enlem": "42.4816884220340",
+  "Hiz": "12",
+  "Plaka": "34 XX 0255"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5256",
+  "Saat": "10:24:54",
+  "Boylam": "29.0471948659817",
+  "Enlem": "42.5000708541904",
+  "Hiz": "0",
+  "Plaka": "34 XX 0256"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-257",
+  "Saat": "10:24:16",
+  "Boylam": "29.0089790164010",
+  "Enlem": "42.4999584550801",
+  "Hiz": "38",
+  "Plaka": "34 XX 0257"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1258",
+  "Saat": "12:23:23",
+  "Boylam": "28.9702274761382",
+  "Enlem": "42.4886503668783",
+  "Hiz": "25",
+  "Plaka": "34 XX 0258"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5259",
+  "Saat": "10:23:34",
+  "Boylam": "28.9388727305577",
+  "Enlem": "42.4998596593365",
+  "Hiz": "0",
+  "Plaka": "34 XX 0259"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-260",
+  "Saat": "10:24:45",
+  "Boylam": "28.9277663504737",
+  "Enlem": "42.5001038280821",
+  "Hiz": "0",
+  "Plaka": "34 XX 0260"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1261",
+  "Saat": "10:24:01",
+  "Boylam": "28.9296774443569",
+  "Enlem": "42.5000278405139",
+  "Hiz": "12",
+  "Plaka": "34 XX 0261"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5262",
+  "Saat": "10:23:41",
+  "Boylam": "28.9504424426562",
+  "Enlem": "42.4999058154637",
+  "Hiz": "0",
+  "Plaka": "34 XX 0262"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-263",
+  "Saat": "08:14:44",
+  "Boylam": "29.0412378552190",
+  "Enlem": "42.5000422078316",
+  "Hiz": "0",
+  "Plaka": "34 XX 0263"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1264",
+  "Saat": "10:24:41",
+  "Boylam": "29.0391782057858",
+  "Enlem": "42.4972034202778",
+  "Hiz": "25",
+  "Plaka": "34 XX 0264"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5265",
+  "Saat": "10:23:33",
+  "Boylam": "28.9782943582038",
+  "Enlem": "42.5001354516125",
+  "Hiz": "12",
+  "Plaka": "34 XX 0265"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-266",
+  "Saat": "10:24:39",
+  "Boylam": "28.9547812519508",
+  "Enlem": "42.4676712956313",
+  "Hiz": "38",
+  "Plaka": "34 XX 0266"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1267",
+  "Saat": "10:24:17",
+  "Boylam": "29.0184197366236",
+  "Enlem": "42.5002190082303",
+  "Hiz": "38",
+  "Plaka": "34 XX 0267"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5268",
+  "Saat": "10:24:24",
+  "Boylam": "29.0393080972240",
+  "Enlem": "42.4635905851531",
+  "Hiz": "12",
+  "Plaka": "34 XX 0268"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-269",
+  "Saat": "10:24:18",
+  "Boylam": "28.9527814423730",
+  "Enlem": "42.4675312432795",
+  "Hiz": "0",
+  "Plaka": "34 XX 0269"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1270",
+  "Saat": "16:53:17",
+  "Boylam": "29.0502194518951",
+  "Enlem": "42.4902275593628",
+  "Hiz": "25",
+  "Plaka": "34 XX 0270"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5271",
+  "Saat": "05:43:23",
+  "Boylam": "29.0389399828764",
+  "Enlem": "42.5207920126824",
+  "Hiz": "38",
+  "Plaka": "34 XX 0271"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-272",
+  "Saat": "15:24:33",
+  "Boylam": "28.9702816698131",
+  "Enlem": "42.5074970069351",
+  "Hiz": "25",
+  "Plaka": "34 XX 0272"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1273",
+  "Saat": "10:23:31",
+  "Boylam": "29.0026614962239",
+  "Enlem": "42.4999529441027",
+  "Hiz": "25",
+  "Plaka": "34 XX 0273"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5274",
+  "Saat": "10:24:27",
+  "Boylam": "28.9979101285604",
+  "Enlem": "42.4999565350940",
+  "Hiz": "0",
+  "Plaka": "34 XX 0274"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-275",
+  "Saat": "10:24:31",
+  "Boylam": "29.0287168537948",
+  "Enlem": "42.4998837833288",
+  "Hiz": "0",
+  "Plaka": "34 XX 0275"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1276",
+  "Saat": "10:24:56",
+  "Boylam": "29.0044249873600",
+  "Enlem": "42.5000750975840",
+  "Hiz": "25",
+  "Plaka": "34 XX 0276"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5277",
+  "Saat": "10:24:40",
+  "Boylam": "29.0391547962022",
+  "Enlem": "42.4707076416520",
+  "Hiz": "0",
+  "Plaka": "34 XX 0277"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-278",
+  "Saat": "05:53:08",
+  "Boylam": "29.0297833721665",
+  "Enlem": "42.5099189879316",
+  "Hiz": "25",
+  "Plaka": "34 XX 0278"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1279",
+  "Saat": "10:23:30",
+  "Boylam": "28.9701978466497",
+  "Enlem": "42.4710075088188",
+  "Hiz": "12",
+  "Plaka": "34 XX 0279"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5280",
+  "Saat": "10:24:37",
+  "Boylam": "29.0037293403656",
+  "Enlem": "42.4999983352544",
+  "Hiz": "0",
+  "Plaka": "34 XX 0280"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-281",
+  "Saat": "10:23:39",
+  "Boylam": "28.9581766064295",
+  "Enlem": "42.4674030033853",
+  "Hiz": "0",
+  "Plaka": "34 XX 0281"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1282",
+  "Saat": "10:24:49",
+  "Boylam": "29.0500956798448",
+  "Enlem": "42.4913219553200",
+  "Hiz": "0",
+  "Plaka": "34 XX 0282"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5283",
+  "Saat": "10:24:40",
+  "Boylam": "28.9593003479922",
+  "Enlem": "42.4999684308541",
+  "Hiz": "25",
+  "Plaka": "34 XX 0283"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-284",
+  "Saat": "10:24:30",
+  "Boylam": "29.0391269317243",
+  "Enlem": "42.4863736088967",
+  "Hiz": "0",
+  "Plaka": "34 XX 0284"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1285",
+  "Saat": "10:24:23",
+  "Boylam": "29.0550459225137",
+  "Enlem": "42.5208615548445",
+  "Hiz": "0",
+  "Plaka": "34 XX 0285"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5286",
+  "Saat": "10:23:18",
+  "Boylam": "29.0083878186741",
+  "Enlem": "42.5001299988422",
+  "Hiz": "0",
+  "Plaka": "34 XX 0286"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-287",
+  "Saat": "10:23:53",
+  "Boylam": "28.9978906457865",
+  "Enlem": "42.5000253140584",
+  "Hiz": "0",
+  "Plaka": "34 XX 0287"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1288",
+  "Saat": "10:23:32",
+  "Boylam": "29.0319821872564",
+  "Enlem": "42.5209077753504",
+  "Hiz": "0",
+  "Plaka": "34 XX 0288"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 1",
+  "KapiNo": "X5289",
+  "Saat": "10:24:04",
+  "Boylam": "29.0299437214264",
+  "Enlem": "42.5059620487568",
+  "Hiz": "0",
+  "Plaka": "34 XX 0289"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-290",
+  "Saat": "10:24:44",
+  "Boylam": "28.9870329548013",
+  "Enlem": "42.4999257271888",
+  "Hiz": "0",
+  "Plaka": "34 XX 0290"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1291",
+  "Saat": "10:23:05",
+  "Boylam": "29.0297185268892",
+  "Enlem": "42.5078057036187",
+  "Hiz": "38",
+  "Plaka": "34 XX 0291"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 4",
+  "KapiNo": "X5292",
+  "Saat": "10:23:22",
+  "Boylam": "28.9703669868136",
+  "Enlem": "42.5148188760711",
+  "Hiz": "38",
+  "Plaka": "34 XX 0292"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-293",
+  "Saat": "10:23:34",
+  "Boylam": "28.9699648374717",
+  "Enlem": "42.4674087042872",
+  "Hiz": "12",
+  "Plaka": "34 XX 0293"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1294",
+  "Saat": "10:23:03",
+  "Boylam": "28.9669131388000",
+  "Enlem": "42.5000152744669",
+  "Hiz": "0",
+  "Plaka": "34 XX 0294"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 3",
+  "KapiNo": "X5295",
+  "Saat": "10:24:28",
+  "Boylam": "28.9766548678371",
+  "Enlem": "42.5000742338418",
+  "Hiz": "0",
+  "Plaka": "34 XX 0295"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-296",
+  "Saat": "10:23:48",
+  "Boylam": "28.9666578330425",
+  "Enlem": "42.4780986258667",
+  "Hiz": "0",
+  "Plaka": "34 XX 0296"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1297",
+  "Saat": "18:33:10",
+  "Boylam": "28.9744415640306",
+  "Enlem": "42.5000936000516",
+  "Hiz": "0",
+  "Plaka": "34 XX 0297"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 1",
+  "Garaj": "ÖRNEK GARAJ 2",
+  "KapiNo": "X5298",
+  "Saat": "10:23:44",
+  "Boylam": "28.9929597664839",
+  "Enlem": "42.5000024437209",
+  "Hiz": "12",
+  "Plaka": "34 XX 0298"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 2",
+  "Garaj": null,
+  "KapiNo": "X-299",
+  "Saat": "10:23:55",
+  "Boylam": "28.9544385039021",
+  "Enlem": "42.4675389438368",
+  "Hiz": "0",
+  "Plaka": "34 XX 0299"
+ },
+ {
+  "Operator": "ÖRNEK İŞLETMECİ 3",
+  "Garaj": null,
+  "KapiNo": "X-1300",
+  "Saat": "10:24:42",
+  "Boylam": "29.0155660547540",
+  "Enlem": "42.5000635056061",
+  "Hiz": "0",
+  "Plaka": "34 XX 0300"
+ }
+]

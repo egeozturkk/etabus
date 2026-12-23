@@ -1,0 +1,22 @@
+[Unit]
+Description=IstMap canli tahmin (GTFS-RT TripUpdates)
+After=network-online.target istmap-collector.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=istmap
+WorkingDirectory=/home/istmap/istmap
+ExecStart=/home/istmap/ml-venv/bin/python -m live serve --data data --raw data/raw --archive data/archive --cache data/derived --routes data/static/iett_hat_guzergahlari.geojson --gtfs data/gtfs/iett.gtfs.zip --gtfs-trips data/gtfs/iett_planned.gtfs.zip --table data/derived/segment_table.pkl --departures --correction= --gbm data/derived/gbm_live.txt --gbm-mode publish --asym data/derived/asym_gbm.json
+Restart=always
+RestartSec=60
+# --correction= : Seviye 3 basit düzeltme kapalı (29 Ekim): canlı gözlem bayatlık düzeltmesinden (24 Ekim) sonra Seviye 2
+# tek başına daha iyi (26–28 Ekim 40–60 dk 4,98/4,69/6,12, düzeltmeyle 5,37/4,79/6,16). Tablo gece işinde kurulmaya devam ediyor.
+# --gbm-mode publish (5 Kasım): Seviye 3 LightGBM (canlı girdilerle eğitildi) yayında, kaçırtma düzeltmesi onun hatalarından
+# (asym_gbm.json). Geri almak için bu üç ayarı kaldır (gölge LightGBM ve Seviye 2 + asym.json'a döner).
+# Durdurulunca adımı bitirip motor durumunu kaydeder (live.serve.save_state); açılışta ısınma gerekmez
+TimeoutStopSec=120
+MemoryMax=3G
+
+[Install]
+WantedBy=multi-user.target

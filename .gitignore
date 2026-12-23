@@ -1,0 +1,39 @@
+# Toplanan ham veri, durum dosyaları ve loglar (repoya girmez)
+data/
+logs/
+*.log
+
+# Büyük örnek yanıtlar (küçük örnekler docs/samples/ altında commit edilebilir)
+docs/samples/*.full.*
+docs/samples/*.gz
+
+# Gizli bilgiler
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+.ssh/
+.cdsapirc
+.netrc
+
+# Araç klasörleri (yerel ayarlar, ajan çalışma alanları)
+.claude/
+.ekip/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.venv*/
+venv*/
+ml-venv/
+.pytest_cache/
+
+# macOS
+.DS_Store

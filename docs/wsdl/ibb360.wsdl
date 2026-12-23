@@ -1,0 +1,202 @@
+<wsdl:definitions targetNamespace="http://tempuri.org/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:tns="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetIettArsivGorev_XML">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="Tarih" type="s:string"/>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettArsivGorev_XMLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="GetIettArsivGorev_XMLResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any/>
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettArsivGorev_json">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="Tarih" type="s:string"/>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettArsivGorev_jsonResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="GetIettArsivGorev_jsonResult" type="s:string"/>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettYolculukHat_XML">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="Tarih" type="s:string"/>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettYolculukHat_XMLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="GetIettYolculukHat_XMLResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any/>
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettYolculukHat_json">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="Tarih" type="s:string"/>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetIettYolculukHat_jsonResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element maxOccurs="1" minOccurs="0" name="GetIettYolculukHat_jsonResult" type="s:string"/>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetIettArsivGorev_XMLSoapIn">
+    <wsdl:part element="tns:GetIettArsivGorev_XML" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettArsivGorev_XMLSoapOut">
+    <wsdl:part element="tns:GetIettArsivGorev_XMLResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettArsivGorev_jsonSoapIn">
+    <wsdl:part element="tns:GetIettArsivGorev_json" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettArsivGorev_jsonSoapOut">
+    <wsdl:part element="tns:GetIettArsivGorev_jsonResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettYolculukHat_XMLSoapIn">
+    <wsdl:part element="tns:GetIettYolculukHat_XML" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettYolculukHat_XMLSoapOut">
+    <wsdl:part element="tns:GetIettYolculukHat_XMLResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettYolculukHat_jsonSoapIn">
+    <wsdl:part element="tns:GetIettYolculukHat_json" name="parameters"/>
+  </wsdl:message>
+  <wsdl:message name="GetIettYolculukHat_jsonSoapOut">
+    <wsdl:part element="tns:GetIettYolculukHat_jsonResponse" name="parameters"/>
+  </wsdl:message>
+  <wsdl:portType name="ibb360Soap">
+    <wsdl:operation name="GetIettArsivGorev_XML">
+      <wsdl:input message="tns:GetIettArsivGorev_XMLSoapIn"/>
+      <wsdl:output message="tns:GetIettArsivGorev_XMLSoapOut"/>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettArsivGorev_json">
+      <wsdl:input message="tns:GetIettArsivGorev_jsonSoapIn"/>
+      <wsdl:output message="tns:GetIettArsivGorev_jsonSoapOut"/>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettYolculukHat_XML">
+      <wsdl:input message="tns:GetIettYolculukHat_XMLSoapIn"/>
+      <wsdl:output message="tns:GetIettYolculukHat_XMLSoapOut"/>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettYolculukHat_json">
+      <wsdl:input message="tns:GetIettYolculukHat_jsonSoapIn"/>
+      <wsdl:output message="tns:GetIettYolculukHat_jsonSoapOut"/>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ibb360Soap" type="tns:ibb360Soap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="GetIettArsivGorev_XML">
+      <soap:operation soapAction="http://tempuri.org/GetIettArsivGorev_XML" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettArsivGorev_json">
+      <soap:operation soapAction="http://tempuri.org/GetIettArsivGorev_json" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettYolculukHat_XML">
+      <soap:operation soapAction="http://tempuri.org/GetIettYolculukHat_XML" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettYolculukHat_json">
+      <soap:operation soapAction="http://tempuri.org/GetIettYolculukHat_json" style="document"/>
+      <wsdl:input>
+        <soap:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ibb360Soap12" type="tns:ibb360Soap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="GetIettArsivGorev_XML">
+      <soap12:operation soapAction="http://tempuri.org/GetIettArsivGorev_XML" style="document"/>
+      <wsdl:input>
+        <soap12:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettArsivGorev_json">
+      <soap12:operation soapAction="http://tempuri.org/GetIettArsivGorev_json" style="document"/>
+      <wsdl:input>
+        <soap12:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettYolculukHat_XML">
+      <soap12:operation soapAction="http://tempuri.org/GetIettYolculukHat_XML" style="document"/>
+      <wsdl:input>
+        <soap12:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIettYolculukHat_json">
+      <soap12:operation soapAction="http://tempuri.org/GetIettYolculukHat_json" style="document"/>
+      <wsdl:input>
+        <soap12:body use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ibb360">
+    <wsdl:port binding="tns:ibb360Soap" name="ibb360Soap">
+      <soap:address location="https://api.ibb.gov.tr/iett/ibb/ibb360.asmx"/>
+    </wsdl:port>
+    <wsdl:port binding="tns:ibb360Soap12" name="ibb360Soap12">
+      <soap12:address location="https://api.ibb.gov.tr/iett/ibb/ibb360.asmx"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

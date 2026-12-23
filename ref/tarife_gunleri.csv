@@ -1,0 +1,24 @@
+tarih,tarife,kaynak,not
+2025-10-28,I,arsiv,Cumhuriyet Bayramı arifesi: hafta içi %93 (cumartesi %35)
+2025-10-29,C,arsiv,Cumhuriyet Bayramı: cumartesi %87 (hafta içi %47 pazar %36)
+2026-01-01,P,arsiv,Yılbaşı: pazar %95 (cumartesi %42)
+2026-03-19,I,arsiv,Ramazan Bayramı arifesi: hafta içi %94
+2026-03-20,C,arsiv,Ramazan Bayramı 1. gün: cumartesi %92 (pazar %37)
+2026-03-21,C,arsiv,Ramazan Bayramı 2. gün (cumartesi): cumartesi %93
+2026-03-22,P,arsiv,Ramazan Bayramı 3. gün (pazar): pazar %92
+2026-04-23,C,arsiv,23 Nisan: cumartesi %91
+2026-05-01,C,arsiv,1 Mayıs: cumartesi %88
+2026-05-19,C,arsiv,19 Mayıs: cumartesi %93
+2026-05-26,C,arsiv,Kurban Bayramı arifesi (9 günlük tatil köprüsü): cumartesi %94 (hafta içi %40)
+2026-05-27,P,arsiv,Kurban Bayramı 1. gün: pazar %94 (cumartesi %43)
+2026-05-28,C,arsiv,Kurban Bayramı 2. gün: cumartesi %87
+2026-05-29,C,arsiv,Kurban Bayramı 3. gün: cumartesi %87
+2026-05-30,C,arsiv,Kurban Bayramı 4. gün (cumartesi): cumartesi %90
+2026-07-15,C,arsiv,15 Temmuz: cumartesi %87
+2026-08-30,P,arsiv,Zafer Bayramı (pazar): pazar %94
+2026-10-28,I,arsiv,Cumhuriyet Bayramı arifesi: hafta içi %93
+2026-10-29,C,arsiv,Cumhuriyet Bayramı: cumartesi %87 (yayındaki tarife pazardı: görevlerin %38'i bulundu)
+2027-01-01,P,kural,Yılbaşı: pazar (2026'da pazar %95)
+2027-04-23,C,kural,23 Nisan (cuma): hafta içi resmî tatil → cumartesi
+2027-05-01,C,kural,1 Mayıs (cumartesi)
+2027-05-19,C,kural,19 Mayıs (çarşamba): hafta içi resmî tatil → cumartesi

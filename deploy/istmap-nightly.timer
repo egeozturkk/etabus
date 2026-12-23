@@ -1,0 +1,12 @@
+[Unit]
+Description=IstMap gece isi (arsiv 09:10'da cekilir; planli kalkislar ~14:00'te biter)
+
+[Timer]
+# Saatler UTC: 06:40, 08:15 = Istanbul 09:40 (arsivden hemen sonra), 11:15 (arsiv gecikirse). Gunun tarifesi en yeni
+# tam planli kalkis cekiminden (cekim engel yuzunden ~14:00'te bitiyor: bir onceki gununki); oglen yeniden baslatma yok.
+OnCalendar=*-*-* 06:40:00 UTC
+OnCalendar=*-*-* 08:15:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

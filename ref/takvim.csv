@@ -1,0 +1,66 @@
+baslangic,bitis,tur,ad,dogrulama
+2023-04-20,2023-04-20,arife,Ramazan Bayramı arifesi (yarım gün),bilgi
+2023-04-21,2023-04-23,dini_bayram,Ramazan Bayramı,bilgi
+2023-06-27,2023-06-27,arife,Kurban Bayramı arifesi (yarım gün),bilgi
+2023-06-28,2023-07-01,dini_bayram,Kurban Bayramı,bilgi
+2023-09-11,2024-06-14,okul_donemi,2023-24 eğitim yılı,bilgi
+2023-10-13,2023-10-13,arsiv_ornegi,arşiv denemesi (52.265 görev),arsiv
+2023-10-28,2023-10-28,arife,Cumhuriyet Bayramı arifesi (yarım gün),bilgi
+2023-10-29,2023-10-29,resmi_tatil,Cumhuriyet Bayramı,bilgi
+2023-11-13,2023-11-17,ara_tatil,1. dönem ara tatili,bilgi
+2024-01-01,2024-01-01,resmi_tatil,Yılbaşı,bilgi
+2024-01-22,2024-02-02,yariyil_tatili,Yarıyıl tatili,bilgi
+2024-04-08,2024-04-12,ara_tatil,2. dönem ara tatili,bilgi
+2024-04-09,2024-04-09,arife,Ramazan Bayramı arifesi (yarım gün),bilgi
+2024-04-10,2024-04-12,dini_bayram,Ramazan Bayramı,bilgi
+2024-04-23,2024-04-23,resmi_tatil,Ulusal Egemenlik ve Çocuk Bayramı,bilgi
+2024-05-01,2024-05-01,resmi_tatil,Emek ve Dayanışma Günü,bilgi
+2024-05-19,2024-05-19,resmi_tatil,"Atatürk'ü Anma, Gençlik ve Spor Bayramı",bilgi
+2024-06-15,2024-06-15,arife,Kurban Bayramı arifesi (yarım gün),bilgi
+2024-06-16,2024-06-19,dini_bayram,Kurban Bayramı,bilgi
+2024-07-15,2024-07-15,resmi_tatil,Demokrasi ve Millî Birlik Günü,bilgi
+2024-08-30,2024-08-30,resmi_tatil,Zafer Bayramı,bilgi
+2024-09-09,2025-06-20,okul_donemi,2024-25 eğitim yılı,bilgi
+2024-10-28,2024-10-28,arife,Cumhuriyet Bayramı arifesi (yarım gün),bilgi
+2024-10-29,2024-10-29,resmi_tatil,Cumhuriyet Bayramı,bilgi
+2024-11-11,2024-11-15,ara_tatil,1. dönem ara tatili,bilgi
+2025-01-01,2025-01-01,resmi_tatil,Yılbaşı,bilgi
+2025-01-20,2025-01-31,yariyil_tatili,Yarıyıl tatili,bilgi
+2025-03-29,2025-03-29,arife,Ramazan Bayramı arifesi (yarım gün),bilgi
+2025-03-30,2025-04-01,dini_bayram,Ramazan Bayramı,bilgi
+2025-03-31,2025-04-04,ara_tatil,2. dönem ara tatili,bilgi
+2025-04-23,2025-04-23,resmi_tatil,Ulusal Egemenlik ve Çocuk Bayramı,bilgi
+2025-05-01,2025-05-01,resmi_tatil,Emek ve Dayanışma Günü,bilgi
+2025-05-19,2025-05-19,resmi_tatil,"Atatürk'ü Anma, Gençlik ve Spor Bayramı",bilgi
+2025-06-05,2025-06-05,arife,Kurban Bayramı arifesi (yarım gün),bilgi
+2025-06-06,2025-06-09,dini_bayram,Kurban Bayramı,bilgi
+2025-07-15,2025-07-15,resmi_tatil,Demokrasi ve Millî Birlik Günü,bilgi
+2025-08-30,2025-08-30,resmi_tatil,Zafer Bayramı,bilgi
+2025-09-08,2026-06-26,okul_donemi,2025-26 eğitim yılı,bilgi
+2025-10-28,2025-10-28,arife,Cumhuriyet Bayramı arifesi (yarım gün),bilgi
+2025-10-29,2025-10-29,resmi_tatil,Cumhuriyet Bayramı,arsiv: görev sayısı -16%
+2025-11-10,2025-11-14,ara_tatil,1. dönem ara tatili,bilgi
+2026-01-01,2026-01-01,resmi_tatil,Yılbaşı,arsiv: görev sayısı -30%
+2026-01-19,2026-01-30,yariyil_tatili,Yarıyıl tatili,arsiv: ilk gün görev sayısı -11%
+2026-02-19,2026-03-19,ramazan,Ramazan ayı (iftar saati trafiği),bilgi
+2026-03-16,2026-03-20,ara_tatil,2. dönem ara tatili,bilgi
+2026-03-19,2026-03-19,arife,Ramazan Bayramı arifesi (yarım gün),bilgi
+2026-03-20,2026-03-22,dini_bayram,Ramazan Bayramı,arsiv: görev sayısı -17%
+2026-04-23,2026-04-23,resmi_tatil,Ulusal Egemenlik ve Çocuk Bayramı,arsiv: görev sayısı -16%
+2026-05-01,2026-05-01,resmi_tatil,Emek ve Dayanışma Günü,arsiv: görev sayısı -20%
+2026-05-19,2026-05-19,resmi_tatil,"Atatürk'ü Anma, Gençlik ve Spor Bayramı",arsiv: görev sayısı -14%
+2026-05-25,2026-05-25,kopru,Kurban Bayramı öncesi köprü/idari izin günü (veriden),"arsiv: görev sayısı -15%, takvimde yoktu"
+2026-05-26,2026-05-26,arife,Kurban Bayramı arifesi (yarım gün),arsiv: görev sayısı -14%
+2026-05-27,2026-05-30,dini_bayram,Kurban Bayramı,arsiv: 27–29 Mayıs görev sayısı -27/-16/-16%
+2026-07-15,2026-07-15,resmi_tatil,Demokrasi ve Millî Birlik Günü,arsiv: görev sayısı -12%
+2026-08-30,2026-08-30,resmi_tatil,Zafer Bayramı,bilgi
+2026-09-14,2027-06-30,okul_donemi,2026-27 eğitim yılı (bitiş tahmini),"arsiv: 14 Eylül'de hafta içi görev 52→55 bin, araç 5.800→6.120"
+2026-10-28,2026-10-28,arife,Cumhuriyet Bayramı arifesi (yarım gün),bilgi
+2026-10-29,2026-10-29,resmi_tatil,Cumhuriyet Bayramı,bilgi
+2026-11-16,2026-11-20,ara_tatil,1. dönem ara tatili,MEB 2026-2027 çalışma takvimi
+2027-01-01,2027-01-01,resmi_tatil,Yılbaşı,bilgi
+2027-01-25,2027-02-05,yariyil_tatili,Yarıyıl tatili (2. dönem 8 Şubat 2027),MEB 2026-2027 çalışma takvimi
+2027-03-08,2027-03-12,ara_tatil,2. dönem ara tatili,MEB 2026-2027 çalışma takvimi
+2027-04-23,2027-04-23,resmi_tatil,Ulusal Egemenlik ve Çocuk Bayramı,bilgi
+2027-05-01,2027-05-01,resmi_tatil,Emek ve Dayanışma Günü,bilgi
+2027-05-19,2027-05-19,resmi_tatil,"Atatürk'ü Anma, Gençlik ve Spor Bayramı",bilgi

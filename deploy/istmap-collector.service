@@ -1,0 +1,17 @@
+[Unit]
+Description=IstMap canli veri toplayici
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=istmap
+WorkingDirectory=/opt/istmap
+ExecStart=/usr/bin/python3 -m collector run --data-dir /opt/istmap/data --priority-share 0.75
+Restart=always
+RestartSec=30
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

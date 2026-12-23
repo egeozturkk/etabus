@@ -1,0 +1,10 @@
+[Unit]
+Description=IstMap gece isi: arsiv, durak gecisleri, segment tablosu, guncel tarife
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=istmap
+WorkingDirectory=/home/istmap/istmap
+ExecStart=/usr/bin/python3 scripts/vm/nightly.py --data data
+MemoryMax=6G

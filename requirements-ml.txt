@@ -1,0 +1,5 @@
+# Sadece model eğitimi için (ETA Seviye 3, LightGBM). Toplayıcı ve canlı servisler standart kütüphaneyle çalışır.
+# VM kurulumu (2026-10-22): sudo apt-get install python3.12-venv libgomp1
+#   python3 -m venv ~/ml-venv && ~/ml-venv/bin/python -m pip install -r requirements-ml.txt
+numpy==2.5.4
+lightgbm==4.7.0

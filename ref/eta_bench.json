@@ -1,0 +1,9 @@
+{
+  "note": "ETA sabit ölçüm günleri (eta bench). 'tune' günlerinde dene ve ayarla; 'holdout' günlerine sadece karar vermeden önce bak, onlarla ayar seçme. Kontrol günleri 207cbbe ve EB_K ölçümlerinde görüldü; hiç bakılmamış veri 2026-11-09 ve sonrası (--rolling N). Her test günü için tablo o günden önceki günlerden kurulur. Listeyi değiştirme; yeni günler --rolling ile gelir.",
+  "tune": ["2026-10-27", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-03"],
+  "holdout": ["2026-11-02", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08"],
+  "exclude": {
+    "2026-10-28": "Cumhuriyet Bayramı arifesi (yarım gün)",
+    "2026-10-29": "Cumhuriyet Bayramı"
+  }
+}
