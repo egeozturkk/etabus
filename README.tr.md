@@ -67,7 +67,8 @@ Rakamları okurken bilmen gerekenler:
 - Yalnız otobüsler var. Metrobüs hatları aynı yolu kullandığı için birbirinden ayırt edilemiyor, bu yüzden metrobüs tahmini
   yok.
 
-LightGBM'in sonuçları [İngilizce README'de](README.md), bütün ölçümler [docs/eta-durum.md](docs/eta-durum.md) dosyasında.
+LightGBM, modelin hiç görmediği iki haftada toplam hatayı %7 azalttı; 10 dakikadan kısa beklemelerde ise çok az kötüleştirdi.
+Tablosu [İngilizce README'de](README.md), bütün ölçümler [docs/eta-durum.md](docs/eta-durum.md) dosyasında.
 
 ## Gerçek veriyle çalıştırmak istersen
 

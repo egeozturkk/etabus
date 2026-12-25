@@ -217,6 +217,26 @@ raporunda planlı / blok kuralı / model olarak ölçüyor ve gerçek kalkışla
 (`eta dep-train --features data/derived/dep_live_features`); gölge ölçümünde planlıdan ve blok kuralından iyiyse
 `--dep-model-mode publish` ile yayına geçer.
 
+**LightGBM iki haftalık sınav ve daha uzun eğitim (25 Aralık 2026):** canlı girdili kayıt (`gbm_live_features`, 25 Ekim –
+21 Aralık, ~25 milyon satır). Seçim 24 Kasım – 7 Aralık'ta yapıldı; sınav 8–14 ve 15–21 Aralık, her hafta yalnız ondan
+önceki günlerle eğitilen modelle (haftalık yeniden eğitim gibi). ~4,0 milyon satırlık örnek (satırların yarısı), dk:
+
+| Gerçek ufuk | Seviye 2 | Eski eğitim (10 gün, temel girdiler) | Yeni eğitim (28 gün + aracın kendi temposu) |
+|---|---|---|---|
+| 0–5 dk | 0,534 | 0,546 | 0,544 |
+| 5–10 dk | 1,003 | 1,038 | 1,027 |
+| 10–20 dk | 1,644 | 1,621 | 1,592 |
+| 20–40 dk | 2,996 | 2,824 | 2,770 |
+| 40–60 dk | 5,407 | 4,785 | 4,698 |
+| 0–60 dk | 2,241 | 2,112 | 2,076 |
+
+- Yeni eğitim eskisinden %1,7, Seviye 2'den %7,4 iyi (ikisi de 14 günün 14'ünde); 0–10 dk'da Seviye 2'den biraz kötü.
+- Gösterilenden 1 dk'dan fazla erken gelen otobüs payı artıyor (5–60 dk: %19,8 → %29,2); yayında bunu `eta.asym` karşılıyor,
+  tabloda o adım yok.
+- Alınmayanlar: okul tatili bayrağı, 255 yaprak, 1000 tur, hattın geçmiş sapması, oran hedefi, son bir saatin tahmin hatası.
+- 01–09 ve 18–20 arasında veri yok; sabah zirvesi ne eğitimde ne sınavda.
+- Gece işi: `gbm-train --days 28 --sample 0.36` (bellek 10 günlük eğitimle aynı kalsın diye).
+
 ## 6. Bilinen zayıflıklar
 
 1. **Veri kısa:** segment tablosu 4–5 günlük; hafta sonu ve tatil hiç yok. Bütün ETA ölçümleri tek test gününe (15 Ekim) dayanıyor.

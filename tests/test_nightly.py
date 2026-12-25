@@ -507,6 +507,8 @@ class ServedSteps(Base):
         self.assertEqual(len(f.called("eta", "gbm-train")), 1)
         argv = [a for a in f.argvs if "gbm-train" in a][0]
         self.assertEqual(argv[:4], ["nice", "-n", "19", FAKE_ML])
+        self.assertEqual(argv[argv.index("--days") + 1], "28")
+        self.assertEqual(argv[argv.index("--sample") + 1], "0.36")  # bellek: 8 GB'lık VM
 
     def test_17b_no_ml_python(self):
         make_data(self.root, TODAY, [YDAY])

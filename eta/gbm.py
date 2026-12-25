@@ -22,7 +22,7 @@ BASE = ["shown", "hour", "dtype", "weekday", "n_ahead", "dist_ahead", "last_age"
 FEATURE_SETS = {"temel": BASE, "trafik 5 dk": BASE + ["ti", "ti_d30", "ti_dev"],
                 "trafik saatlik": BASE + ["ti_hourly", "ti_hourly_age"],
                 "temel+kendi": BASE + ["own_ratio", "own_ratio_10"]}
-FEATURES = BASE  # varsayılan model girdileri (bütün günlerle eğitilen)
+FEATURES = FEATURE_SETS["temel+kendi"]  # yayın modelinin girdileri (8–21 Aralık 2026 ölçümü: docs/eta-durum.md)
 BUCKETS = [(0, 5), (5, 10), (10, 20), (20, 40), (40, 60)]
 PARAMS = {"objective": "l1", "learning_rate": 0.05, "num_leaves": 63, "min_data_in_leaf": 200,
           "feature_fraction": 0.9, "bagging_fraction": 0.8, "bagging_freq": 1, "verbose": -1, "num_threads": 1}
@@ -30,11 +30,13 @@ ROUNDS = 400
 MIN_SHOWN = correction.MIN_SHOWN
 
 
-def load(paths, features=None):
-    """features: yüklenecek girdiler (varsayılan bütün kümeler). Sütunlar array('d') ile (değer başına 8 bayt; Python
+def load(paths, features=None, sample=None):
+    """sample: her günün satırlarından rastgele alınacak pay (0–1; aynı dosyada hep aynı satırlar). Çok günle eğitimi
+    aynı bellekte tutar. features: yüklenecek girdiler (varsayılan bütün kümeler). Sütunlar array('d') ile (değer başına 8 bayt; Python
     listesi ~32 bayt): 14 günlük tablo listeyle 8 GB'lık VM'de belleği aşıyor, gece işi SIGKILL ile duruyordu
     (1–4 Kasım)."""
     import array
+    import random
     import numpy as np
     allf = sorted(set(features) if features else {f for v in FEATURE_SETS.values() for f in v})
     names = allf + [k for k in ("actual", "now", "shown") if k not in allf]
@@ -42,8 +44,11 @@ def load(paths, features=None):
     days = []
     nan = float("nan")
     for p in paths:
+        rnd = random.Random(os.path.basename(p)).random
         with gzip.open(p, "rt", newline="") as f:
             for r in csv.DictReader(f):
+                if sample and rnd() >= sample:
+                    continue
                 for k in names:
                     v = r.get(k, "")
                     cols[k].append(float(v) if v not in ("", "nan") else nan)
@@ -75,13 +80,13 @@ def predict(model, data, mask, features=FEATURES):
     return np.where(shown >= MIN_SHOWN, shown + model.predict(X), shown)
 
 
-def evaluate(feature_dir, test_days=3, out=None, sets=None, days=None):
-    """days: sadece en yeni bu kadar gün (bellek: 6 gün ~4 milyon satır)."""
+def evaluate(feature_dir, test_days=3, out=None, sets=None, days=None, sample=None):
+    """days: sadece en yeni bu kadar gün (bellek: 6 gün ~4 milyon satır); sample: bkz. load."""
     import numpy as np
     paths = sorted(glob.glob(os.path.join(feature_dir, "*.csv.gz")))[-days:] if days else \
         sorted(glob.glob(os.path.join(feature_dir, "*.csv.gz")))
     need = FEATURES if not test_days and not sets else sorted({f for v in (sets or FEATURE_SETS).values() for f in v})
-    data, days = load(paths, need)
+    data, days = load(paths, need, sample)
     uniq = sorted(set(days))
     print(f"{len(days)} satır, günler: {', '.join(uniq)}")
     lines = []

@@ -104,6 +104,7 @@ def main():
     gt.add_argument("--report", help="ölçüm raporu dosyası")
     gt.add_argument("--sets", nargs="+", help="sadece bu girdi kümeleri (eta.gbm.FEATURE_SETS adları)")
     gt.add_argument("--days", type=int, help="sadece en yeni bu kadar gün")
+    gt.add_argument("--sample", type=float, help="her günün satırlarından alınacak pay (0–1; varsayılan hepsi)")
     db = sub.add_parser("dep-build", help="kalkış gecikmesi girdi tablosu (görev arşivinden)")
     db.add_argument("--archive", nargs="+", default=["data/archive"])
     db.add_argument("--start", required=True, help="YYYY-MM-DD")
@@ -191,7 +192,7 @@ def main():
         from .gbm import evaluate as gevaluate
         from .gbm import FEATURE_SETS
         text = gevaluate(a.features, a.test_days, a.out, {k: FEATURE_SETS[k] for k in a.sets} if a.sets else None,
-                         a.days)
+                         a.days, a.sample)
         if a.report:
             with open(a.report, "w") as f:
                 f.write(text + "\n")

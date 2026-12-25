@@ -751,16 +751,17 @@ def _age(path):
 
 
 def late_train(n: Night):
-    # Seviye 3 LightGBM modeli: haftada bir, canlı girdili son 10 günle (gölge kaydından etiketlenen
-    # gbm_live_features). Yayıncı gbm_live.txt'yi kullanır.
+    # Seviye 3 LightGBM modeli: haftada bir, canlı girdili son 28 günle (gölge kaydından etiketlenen
+    # gbm_live_features). Satırların %36'sı okunur: bellek ve süre, bütün satırlarla 10 günlük eğitimle aynı kalır.
+    # Yayıncı gbm_live.txt'yi kullanır.
     gm = n.p("derived", "gbm_live.txt")
     glf = n.p("derived", "gbm_live_features")
     if glob.glob(os.path.join(glf, "*.csv.gz")) and _age(gm) > 7 * 86400:
         if n.backlog and _age(gm) < 8 * 86400:
             log.info("bekleyen gün var, LightGBM eğitimi ertelendi (en fazla 1 gün)")
         else:
-            n.py("gbm-train", "-m", "eta", "gbm-train", "--features", glf, "--test-days", "0", "--days", "10",
-                 "--out", gm, ml=True)
+            n.py("gbm-train", "-m", "eta", "gbm-train", "--features", glf, "--test-days", "0", "--days", "28",
+                 "--sample", "0.36", "--out", gm, ml=True)
     if _late(n):
         return
     # Kalkış gecikmesi modeli (eta.depgbm): haftalık yeniden eğitim

@@ -61,25 +61,26 @@ These are average errors in minutes, measured on real buses in İstanbul.
 | 20-40 min | 7.1 | **3.7** |
 | 40-60 min | 11.3 | **6.6** |
 
-What LightGBM adds, on live predictions logged on 19 October 2026 (trained on the other four days of 17-21 October):
+What LightGBM adds, on live predictions from 8-21 December 2026 (the model was trained only on earlier days):
 
 | Time to arrival | Without LightGBM | With LightGBM |
 |---|---|---|
-| 0-5 min | 0.77 | **0.72** |
-| 5-10 min | 1.40 | **1.29** |
-| 10-20 min | 2.25 | **1.96** |
-| 20-40 min | 3.88 | **3.18** |
-| 40-60 min | 6.03 | **4.83** |
+| 0-5 min | **0.53** | 0.54 |
+| 5-10 min | **1.00** | 1.03 |
+| 10-20 min | 1.64 | **1.59** |
+| 20-40 min | 3.00 | **2.77** |
+| 40-60 min | 5.41 | **4.70** |
 
-The tables use different days and samples, so don't compare one with the other. 20 and 21 October looked similar, except
-that on the 21st LightGBM made the 5-10 minute range worse (1.48 against 1.40).
+It cuts the error by 7% overall, but slightly hurts waits under 10 minutes. The two tables use different days, so don't
+compare one with the other.
 
 Some things to know before trusting these numbers:
 
 - The first table takes each bus's line from the operator's records, so it does not include mistakes in finding the line. On
   that same day etabus found a line for buses in service 57% of the time, and 98.3% of those were right.
 - Nobody stood at the stops with a watch. "Actual" arrival times are worked out from GPS points too.
-- In a replay test with inputs from the live engine, about half of LightGBM's gain on longer waits disappeared.
+- With LightGBM, more buses come earlier than shown. The live service shortens its predictions to make up for that; the
+  table above is without that step.
 - I have not compared it with other apps.
 - It covers buses only. Metrobüs lines all use the same road and can't be told apart, so they get no prediction.
 
